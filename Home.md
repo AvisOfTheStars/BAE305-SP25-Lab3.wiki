@@ -35,9 +35,9 @@ This lab will require the following equipment:
 _Table 1. Real Values of the Resistors_
 | Resistor Nominal Value (&Omega;) | Measured Value (&Omega;) |
 | :-----: | :-----: |
-| 270 |  |
-| 1000 |  |
-| 2200 |  |
+| 270 | 269.4 |
+| 1000 | 985 |
+| 2.2 | 2.3 |
 
 
 _Table 2. Measurements in a Circuit With an LED Directly Connected to a Switch_
@@ -71,6 +71,23 @@ _Table 3. Measurements on a Circuit With an LED Connected Through a Transistor_
 | LED 1 ($I_C$) |  |  |
 | R2 ($I_B$) |  |  |
 
+
+
+_Table 4. Controlling LED Current Using a Transistor_
+| Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
+| ---- | :----: | :----: | :----: | :----: |
+| T2 |  |  |  |  |
+| T3 ($V_{CE}$) |  |  |  |  |
+| T5 ($V_{BE}$) |  |  |  |  |
+| T6 |  |  |  |  |
+| Component | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
+| R1 |  |  |  |  |
+| LED1 |  |  |  |  |
+| R2 |  |  |  |  |
+|  | Current (Dim LED) | Current (Midpoint 1) | Current (Midpoint 2) | Current (Bright LED) |
+| LED 1 ($I_C$) |  |  |  |  |
+| R2 ($I_B$) |  |  |  |  |
+| Gain ($I_C / I_B$) |  |  |  |  |
 
 ## Section 2: Motor Driving Circuit**
 
