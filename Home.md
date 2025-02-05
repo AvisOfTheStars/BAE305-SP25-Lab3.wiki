@@ -78,24 +78,42 @@ _Table 3. Measurements on a Circuit With an LED Connected Through a Transistor_
 
 
 _Table 4. Controlling LED Current Using a Transistor_
-| Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
+| Test Point | Voltage (Dim LED, V) | Voltage (Midpoint 1, V) | Voltage (Midpoint 2, V) | Voltage (Bright LED, V) |
+| ---- | :----: | :----: | :----: | :----: |
+| T2 | 4.697 | 4.482 | 3.247 | 2.067 |
+| T3 ($V_{CE}$) | 2.831 | 2.572 | 1.271 | 0.011 |
+| T5 ($V_{BE}$) | 0.565 | 0.570 | 0.602 | 0.699 |
+| T6 | 0.571 | 0.577 | 0.627 | 4.989 |
+| Component | Voltage (Dim LED, V) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED, V) |
+| R1 | 0.301 | 0.531 | 1.834 | 2.848 |
+| LED1 | 1.859 | 1.898 | 1.990 | 2.054 |
+| R2 | 0.005 | 0.008 | 0.025 | 4.222 |
+|  | Current (Dim LED, mA) | Current (Midpoint 1, mA) | Current (Midpoint 2, mA) | Current (Bright LED, mA) |
+| LED 1 ($I_C$) | 0.98 | 1.82 | 6.68 | 10.60 |
+| R2 ($I_B$) | 0.0028 | 0.0087 | 0.0235 | 4.33 |
+| Gain ($I_C / I_B$) | 350 | 209.2 | 284.3 | 2.448 |
+
+R2 measured in microamps for all except brightest b/c too small
+
+
+## Section 2: Motor Driving Circuit**
+
+
+_Table 5. Controlling Motor Current and Speed Using a Transistor_
+| Test Point | Voltage (Dim LED, V) | Voltage (Midpoint 1, V) | Voltage (Midpoint 2, V) | Voltage (Bright LED, V) |
 | ---- | :----: | :----: | :----: | :----: |
 | T2 |  |  |  |  |
 | T3 ($V_{CE}$) |  |  |  |  |
 | T5 ($V_{BE}$) |  |  |  |  |
 | T6 |  |  |  |  |
-| Component | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
+| Component | Voltage (Dim LED, V) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED, V) |
 | R1 |  |  |  |  |
 | LED1 |  |  |  |  |
 | R2 |  |  |  |  |
-|  | Current (Dim LED) | Current (Midpoint 1) | Current (Midpoint 2) | Current (Bright LED) |
+|  | Current (Dim LED, mA) | Current (Midpoint 1, mA) | Current (Midpoint 2, mA) | Current (Bright LED, mA) |
 | LED 1 ($I_C$) |  |  |  |  |
 | R2 ($I_B$) |  |  |  |  |
 | Gain ($I_C / I_B$) |  |  |  |  |
-
-## Section 2: Motor Driving Circuit**
-
-
 
 # Discussion: 
 
