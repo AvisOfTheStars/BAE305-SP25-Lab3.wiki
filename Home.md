@@ -27,6 +27,9 @@ This lab will require the following equipment:
 Notes:
 * Voltage is constant for individual LEDs
 * Voltage into Collector end of transistor should be small to remain in saturation region
+* Voltage from B to E of transistor is spec to 0.7V
+    * 4.3 mA 
+
 
 ### Part 2: Motor Driving Circuit
 
@@ -100,20 +103,20 @@ R2 measured in microamps for all except brightest b/c too small
 
 
 _Table 5. Controlling Motor Current and Speed Using a Transistor_
-| Test Point | Voltage (Dim LED, V) | Voltage (Midpoint 1, V) | Voltage (Midpoint 2, V) | Voltage (Bright LED, V) |
+| Test Point | Voltage (Slow Motor, V) | Voltage (Midpoint 1, V) | Voltage (Midpoint 2, V) | Voltage (Fast Motor, V) |
 | ---- | :----: | :----: | :----: | :----: |
-| T2 |  |  |  |  |
-| T3 ($V_{CE}$) |  |  |  |  |
-| T5 ($V_{BE}$) |  |  |  |  |
-| T6 |  |  |  |  |
-| Component | Voltage (Dim LED, V) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED, V) |
-| R1 |  |  |  |  |
-| LED1 |  |  |  |  |
-| R2 |  |  |  |  |
-|  | Current (Dim LED, mA) | Current (Midpoint 1, mA) | Current (Midpoint 2, mA) | Current (Bright LED, mA) |
-| LED 1 ($I_C$) |  |  |  |  |
-| R2 ($I_B$) |  |  |  |  |
-| Gain ($I_C / I_B$) |  |  |  |  |
+| T2 | 4.642 | 4.529 | 4.312 | 4.276 |
+| T3 ($V_{CE}$) | 3.188 | 0.572 | 0.442 | 0.131 |
+| T5 ($V_{BE}$) | 0.669 | 0.706 | 0.702 | 0.729 |
+| T6 | 0.925 | 1.120 | 1.133 | 2.443 |
+| Component | Voltage (Slow Motor, V) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Fast Motor, V) |
+| R1 | 0.174 | 0.251 | 0.251 | 0.261 |
+| M1 | 1.597 | 3.671 | 3.973 | 4.396 |
+| R2 | 0.262 | 0.398 | 0.387 | 1.757 |
+|  | Current (Slow Motor, mA) | Current (Midpoint 1, mA) | Current (Midpoint 2, mA) | Current (Slow Motor, mA) |
+| M1 ($I_C$) | 80.5 | 116.3 | 118.3 | 113.6 |
+| R2 ($I_B$) | 0.230 | 0.375 | 0.3753 | 1.82 |
+| Gain ($I_C / I_B$) | 350 | 310.1 | 315.2 | 62.42 |
 
 # Discussion: 
 
