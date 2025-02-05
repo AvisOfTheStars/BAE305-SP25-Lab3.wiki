@@ -24,6 +24,10 @@ This lab will require the following equipment:
 ### Part 1: LED Driving Circuits
 
 
+Notes:
+* Voltage is constant for individual LEDs
+* Voltage into Collector end of transistor should be small to remain in saturation region
+
 ### Part 2: Motor Driving Circuit
 
 
@@ -41,35 +45,35 @@ _Table 1. Real Values of the Resistors_
 
 
 _Table 2. Measurements in a Circuit With an LED Directly Connected to a Switch_
-| Test Point | Voltage (Switch On) | Voltage (Switch Off) |
+| Test Point | Voltage (Switch On, V) | Voltage (Switch Off, V) |
 | ---- | :----: | :----: |
 | T2 | 2.066 | 5.002 |
 | T3 | 0.004 | 3.464 |
 |  |  |  |
-| Component | Voltage Across (Switch On) | Voltage Across (Switch Off) |
+| Component | Voltage Across (Switch On, V) | Voltage Across (Switch Off, V) |
 | R1 | 2.902 | 0.000 |
 | LED1 | 2.059 | 0.057 |
 | S1 | 0.005 | 3.476 |
-|  | Current Through (Switch On) | Current Through (Switch Off) |
-| LED 1 | 10.81 mA | 0.01 mA |
+|  | Current Through (Switch On, mA) | Current Through (Switch Off, mA) |
+| LED 1 | 10.81 | 0.01 |
 
 
 
 _Table 3. Measurements on a Circuit With an LED Connected Through a Transistor_
-| Test Point | Voltage (Switch On) | Voltage (Switch Off) |
+| Test Point | Voltage (Switch On, V) | Voltage (Switch Off, V) |
 | ---- | :----: | :----: |
-| T2 |  |  |
-| T3 ($V_{CE}$) |  |  |
-| T5 ($V_{BE}$) |  |  |
-| T6 |  |  |
-| Component | Voltage Across (Switch On) | Voltage Across (Switch Off) |
-| R1 |  |  |
-| LED1 |  |  |
-| R2 |  |  |
-| S1 |  |  |
-|  | Current Through (Switch On) | Current Through (Switch Off) |
-| LED 1 ($I_C$) |  |  |
-| R2 ($I_B$) |  |  |
+| T2 | 2.073 | 5.003 |
+| T3 ($V_{CE}$) | 0.020 | 3.473 |
+| T5 ($V_{BE}$) | 0.710 | 0.000 |
+| T6 | 4.972 | 0.002 |
+| Component | Voltage Across (Switch On, V) | Voltage Across (Switch Off, V) |
+| R1 | 2.890 | 0.000 |
+| LED1 | 2.056 | 0.191 |
+| R2 | 4.225 | 0.000 |
+| S1 | 0.000 | 4.539 |
+|  | Current Through (Switch On, mA) | Current Through (Switch Off, mA) |
+| LED 1 ($I_C$) | 10.65 | 0.01 |
+| R2 ($I_B$) | 4.32 | 0.01 |
 
 
 
