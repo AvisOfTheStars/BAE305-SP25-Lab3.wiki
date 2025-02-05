@@ -43,15 +43,15 @@ _Table 1. Real Values of the Resistors_
 _Table 2. Measurements in a Circuit With an LED Directly Connected to a Switch_
 | Test Point | Voltage (Switch On) | Voltage (Switch Off) |
 | ---- | :----: | :----: |
-| T2 |  |  |
-| T3 |  |  |
+| T2 | 2.066 | 5.002 |
+| T3 | 0.004 | 3.464 |
 |  |  |  |
 | Component | Voltage Across (Switch On) | Voltage Across (Switch Off) |
-| R1 |  |  |
-| LED1 |  |  |
-| S1 |  |  |
+| R1 | 2.902 | 0.000 |
+| LED1 | 2.059 | 0.057 |
+| S1 | 0.005 | 3.476 |
 |  | Current Through (Switch On) | Current Through (Switch Off) |
-| LED 1 |  |  |
+| LED 1 | 10.81 mA | 0.01 mA |
 
 
 
