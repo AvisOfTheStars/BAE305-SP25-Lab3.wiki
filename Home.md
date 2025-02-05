@@ -34,7 +34,7 @@ This lab will require the following equipment:
 
 _Table 1. Real Values of the Resistors_
 | Resistor Nominal Value (&Omega;) | Measured Value (&Omega;) |
-| ----- | ----- |
+| :-----: | :-----: |
 | 270 |  |
 | 1000 |  |
 | 2200 |  |
@@ -42,7 +42,7 @@ _Table 1. Real Values of the Resistors_
 
 _Table 2. Measurements in a Circuit With an LED Directly Connected to a Switch_
 | Test Point | Voltage (Switch On) | Voltage (Switch Off) |
-| ---- | ---- | ---- |
+| ---- | :----: | :----: |
 | T2 |  |  |
 | T3 |  |  |
 |  |  |  |
@@ -52,6 +52,24 @@ _Table 2. Measurements in a Circuit With an LED Directly Connected to a Switch_
 | S1 |  |  |
 |  | Current Through (Switch On) | Current Through (Switch Off) |
 | LED 1 |  |  |
+
+
+
+_Table 3. Measurements on a Circuit With an LED Connected Through a Transistor_
+| Test Point | Voltage (Switch On) | Voltage (Switch Off) |
+| ---- | :----: | :----: |
+| T2 |  |  |
+| T3 ($V_{CE}$) |  |  |
+| T5 ($V_{BE}$) |  |  |
+| T6 |  |  |
+| Component | Voltage Across (Switch On) | Voltage Across (Switch Off) |
+| R1 |  |  |
+| LED1 |  |  |
+| R2 |  |  |
+| S1 |  |  |
+|  | Current Through (Switch On) | Current Through (Switch Off) |
+| LED 1 ($I_C$) |  |  |
+| R2 ($I_B$) |  |  |
 
 
 ## Section 2: Motor Driving Circuit**
