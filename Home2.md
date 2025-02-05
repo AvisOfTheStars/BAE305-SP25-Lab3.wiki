@@ -1,0 +1,65 @@
+# Lab Report 3: Transistors as Switches
+
+* Benjamin Lin
+* Avis Chen
+
+  02/17/2025
+
+# Lab Summary
+
+
+# Methods/Tests: 
+
+This lab will require the following equipment:
+* 1 Digital Multimeter
+* 1 DC Power Supply
+* Resistors: 2.2Ω, 270Ω, 1kΩ
+* 1 LED (any type)
+* 1 sliding switch (from the Sparkfun inventor’s kit)
+* 1 electric motor (from the Sparkfun inventor's kit)
+* 1 NTE 125 diode
+* 1 1kΩ trimmer potentiometer
+* 1 TIP31C transistor
+
+### Part 1: LED Driving Circuits
+
+
+### Part 2: Motor Driving Circuit
+
+
+# Results: 
+
+## Section 1: LED Driving Circuits
+**Objective 1: **
+
+_Table 1. Real Values of the Resistors_
+| Resistor Nominal Value (&Omega;) | Measured Value (&Omega;) |
+| ----- | ----- |
+| 270 |  |
+| 1000 |  |
+| 2200 |  |
+
+
+_Table 2. Measurements in a Circuit With an LED Directly Connected to a Switch_
+| Test Point | Voltage (Switch On) | Voltage (Switch Off) |
+| ---- | ---- | ---- |
+| T2 |  |  |
+| T3 |  |  |
+|  |  |  |
+| Component | Voltage Across (Switch On) | Voltage Across (Switch Off) |
+| R1 |  |  |
+| LED1 |  |  |
+| S1 |  |  |
+|  | Current Through (Switch On) | Current Through (Switch Off) |
+| LED 1 |  |  |
+
+
+## Section 2: Motor Driving Circuit**
+
+
+
+# Discussion: 
+
+
+# Conclusion: 
+
