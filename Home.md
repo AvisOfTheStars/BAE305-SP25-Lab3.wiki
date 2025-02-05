@@ -99,7 +99,7 @@ _Table 4. Controlling LED Current Using a Transistor_
 R2 measured in microamps for all except brightest b/c too small
 
 
-## Section 2: Motor Driving Circuit**
+## Section 2: Motor Driving Circuit
 
 
 _Table 5. Controlling Motor Current and Speed Using a Transistor_
@@ -113,7 +113,7 @@ _Table 5. Controlling Motor Current and Speed Using a Transistor_
 | R1 | 0.174 | 0.251 | 0.251 | 0.261 |
 | M1 | 1.597 | 3.671 | 3.973 | 4.396 |
 | R2 | 0.262 | 0.398 | 0.387 | 1.757 |
-|  | Current (Slow Motor, mA) | Current (Midpoint 1, mA) | Current (Midpoint 2, mA) | Current (Slow Motor, mA) |
+|  | Current (Slow Motor, mA) | Current (Midpoint 1, mA) | Current (Midpoint 2, mA) | Current (Fast Motor, mA) |
 | M1 ($I_C$) | 80.5 | 116.3 | 118.3 | 113.6 |
 | R2 ($I_B$) | 0.230 | 0.375 | 0.3753 | 1.82 |
 | Gain ($I_C / I_B$) | 350 | 310.1 | 315.2 | 62.42 |
