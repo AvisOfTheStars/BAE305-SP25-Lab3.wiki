@@ -32,16 +32,19 @@ Notes:
 
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%201%20LED%20Switch.png)
+
 _Figure : Circuit diagram featuring an LED in series with a switch._
 
 
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%202%20LED%20Transistor%20Switch.png)
+
 _Figure : Circuit diagram featuring a LED driven by a fixed current transistor._
 
 
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%203%20LED%20Transistor%20Potentiometer.png)
+
 _Figure : Circuit diagram of an LED driven by a varied current transistor._
 
 In the circuit diagram above, R3 is a controlled resistance potentiometer. Altering the resistance of R3 changes the characteristics of the circuit.
@@ -49,6 +52,7 @@ In the circuit diagram above, R3 is a controlled resistance potentiometer. Alter
 ### Part 2: Motor Driving Circuit
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%204%20Motor%20Transistor%20Potentiometer.png)
+
 _Figure : Controlling Motor Current and Speed using a Transistor._
 
 # Results: 
@@ -113,7 +117,7 @@ _Table 4. Controlling LED Current Using a Transistor_
 | R2 ($I_B$) | 0.0028 | 0.0087 | 0.0235 | 4.33 |
 | Gain ($I_C / I_B$) | 350 | 209.2 | 284.3 | 2.448 |
 
-R2 measured in microamps for all except brightest b/c too small
+R2 measured in microamps (reported in miliamps regardless) for all except brightest b/c too small
 
 
 ## Section 2: Motor Driving Circuit
@@ -136,6 +140,12 @@ _Table 5. Controlling Motor Current and Speed Using a Transistor_
 | Gain ($I_C / I_B$) | 350 | 310.1 | 315.2 | 62.42 |
 
 # Discussion: 
+**Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?**
+
+As seen in Table 5, the voltage drop across the transistor when the motor was operating at its fastest was 0.131 Volts. This voltage is approximately 12 times greater than the voltage drop across the transistor for LED circuit at its brightest (0.011V, Table 4). However, the two circuits are not directly comparable. Though the circuit branches leading into the base of the transistor are equivalent, the resistor R1 preceding the motor/LED differed (2.2&Omega; vs 270 &Omega;). 
+
+**Discussion Question 2: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
+
 
 
 # Conclusion: 
