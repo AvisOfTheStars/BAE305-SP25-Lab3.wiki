@@ -6,7 +6,7 @@
   02/17/2025
 
 # Lab Summary
-
+In this lab we were introduced to transistors and motors. Through the investigation of four similar circuits we determined that the gain of our transistor was not a fixed property. Additionally, a voltage drop was observed across the transistor (from collector to emitter), further supporting that it was not an ideal element. 
 
 # Methods/Tests: 
 
@@ -14,38 +14,43 @@ This lab will require the following equipment:
 * 1 Digital Multimeter
 * 1 DC Power Supply
 * Resistors: 2.2Ω, 270Ω, 1kΩ
+* 1 1kΩ trimmer potentiometer
 * 1 LED (any type)
 * 1 sliding switch (from the Sparkfun inventor’s kit)
 * 1 electric motor (from the Sparkfun inventor's kit)
 * 1 NTE 125 diode
-* 1 1kΩ trimmer potentiometer
 * 1 TIP31C transistor
 
 ### Part 1: LED Driving Circuits
-
-
-Notes:
+Notes (temporary):
 * Voltage is constant for individual LEDs
 * Voltage into Collector end of transistor should be small to remain in saturation region
 * Voltage from B to E of transistor is spec to 0.7V
     * 4.3 mA 
 
+Begin the lab by measuring the actual resistance of all resistors that will be used. Record each value and verify that every resistor is within tolerance.
+
+Assemble the circuit shown below in Figure 1 on the breadboard. 
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%201%20LED%20Switch.png)
 
-_Figure : Circuit diagram featuring an LED in series with a switch._
+_Figure 1: Circuit diagram featuring an LED in series with a switch. Retrieved from Lab 3 Manual._
 
+For both states of the switch, use the digital multimeter measure and record the voltage drop across each component and the current through the circuit. Since all elements are connected in series the current should be the same at all points.
 
+Use Ohm's Law (V = IR) to calculate the current through the resistor. The calculated value should align with the measured value.
+
+The voltage drop measured across the LED in this step is the maximum voltage drop across the LED. 
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%202%20LED%20Transistor%20Switch.png)
 
-_Figure : Circuit diagram featuring a LED driven by a fixed current transistor._
+_Figure : Circuit diagram featuring a LED driven by a fixed current transistor. Retrieved from Lab 3 Manual._
 
 
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%203%20LED%20Transistor%20Potentiometer.png)
 
-_Figure : Circuit diagram of an LED driven by a varied current transistor._
+_Figure : Circuit diagram of an LED driven by a varied current transistor. Retrieved from Lab 3 Manual._
 
 In the circuit diagram above, R3 is a controlled resistance potentiometer. Altering the resistance of R3 changes the characteristics of the circuit.
 
@@ -53,7 +58,7 @@ In the circuit diagram above, R3 is a controlled resistance potentiometer. Alter
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%204%20Motor%20Transistor%20Potentiometer.png)
 
-_Figure : Controlling Motor Current and Speed using a Transistor._
+_Figure : Controlling Motor Current and Speed using a Transistor. Retrieved from Lab 3 Manual._
 
 # Results: 
 
