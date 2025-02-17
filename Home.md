@@ -31,8 +31,25 @@ Notes:
     * 4.3 mA 
 
 
+![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%201%20LED%20Switch.png)
+_Figure : Circuit diagram featuring an LED in series with a switch._
+
+
+
+![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%202%20LED%20Transistor%20Switch.png)
+_Figure : Circuit diagram featuring a LED driven by a fixed current transistor._
+
+
+
+![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%203%20LED%20Transistor%20Potentiometer.png)
+_Figure : Circuit diagram of an LED driven by a varied current transistor._
+
+In the circuit diagram above, R3 is a controlled resistance potentiometer. Altering the resistance of R3 changes the characteristics of the circuit.
+
 ### Part 2: Motor Driving Circuit
 
+![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%204%20Motor%20Transistor%20Potentiometer.png)
+_Figure : Controlling Motor Current and Speed using a Transistor._
 
 # Results: 
 
