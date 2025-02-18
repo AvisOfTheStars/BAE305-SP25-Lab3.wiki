@@ -64,7 +64,7 @@ Note that the transistor should be saturated for this step of the lab. After rec
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%203%20LED%20Transistor%20Potentiometer.png)
 
-_Figure : Circuit diagram of an LED driven by a varied current transistor. Retrieved from Lab 3 Manual._
+_Figure 3: Circuit diagram of an LED driven by a varied current transistor. Retrieved from Lab 3 Manual._
 
 In the circuit diagram above, R3 is a controlled resistance potentiometer. Altering the resistance of R3 changes the characteristics of the circuit. 
 
@@ -74,7 +74,7 @@ Turn the potentiometer until the LED is barely illuminated. Record values for vo
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%204%20Motor%20Transistor%20Potentiometer.png)
 
-_Figure : Controlling Motor Current and Speed using a Transistor. Retrieved from Lab 3 Manual._
+_Figure 4: Controlling Motor Current and Speed using a Transistor. Retrieved from Lab 3 Manual._
 
 ### Step 1) Build motor circuit
 
@@ -183,6 +183,17 @@ _Table 5. Controlling Motor Current and Speed Using a Transistor_
 | M1 ($I_C$) | 75.65 | 109.13 | 109.13 | 113.478 |
 | R2 ($I_B$) | 0.4041 | 0.3807 | 0.3929 | 1.7838 |
 | Gain ($I_C / I_B$) | 187.206 | 286.66 | 277.76| 63.619 |
+
+Select portions of data from Table 5 have been highlighted in the graphs below.
+
+![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20VB%20vs%20I.png)
+
+_Figure 5: Transistor Base Voltage vs Current and Gain_
+
+
+![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20VB%20vs%20VCE.png)
+
+_Figure 6: Transistor Base Voltage vs Collector-Emitter Voltage Drop_
 
 # Discussion: 
 ## Discussion Question 1:
