@@ -66,7 +66,9 @@ Note that the transistor should be saturated for this step of the lab. After rec
 
 _Figure : Circuit diagram of an LED driven by a varied current transistor. Retrieved from Lab 3 Manual._
 
-In the circuit diagram above, R3 is a controlled resistance potentiometer. Altering the resistance of R3 changes the characteristics of the circuit.
+In the circuit diagram above, R3 is a controlled resistance potentiometer. Altering the resistance of R3 changes the characteristics of the circuit. 
+
+Turn the potentiometer until the LED is barely illuminated. Record values for voltage, voltage drop, and current. Repeat these measurements with the LED just at full brightness and two evenly spaced points between dim and bright. 
 
 ## Part 2: Motor Driving Circuit
 
@@ -106,7 +108,6 @@ _Table 2. Measurements in a Circuit With an LED Directly Connected to a Switch_
 | ---- | :----: | :----: |
 | T2 | 2.066 | 5.002 |
 | T3 | 0.004 | 3.464 |
-|  |  |  |
 | Component | Voltage Across (Switch On, V) | Voltage Across (Switch Off, V) |
 | R1 | 2.902 | 0.000 |
 | LED1 | 2.059 | 0.057 |
@@ -133,7 +134,7 @@ _Table 3. Measurements on a Circuit With an LED Connected Through a Transistor_
 | LED1 | 2.056 | 0.191 |
 | R2 | 4.225 | 0.000 |
 | S1 | 0.000 | 4.539 |
-| :----: | Current Through (Switch On, mA) | Current Through (Switch Off, mA) |
+|  | Current Through (Switch On, mA) | Current Through (Switch Off, mA) |
 | LED 1 ($I_C$) | 10.65 | 0.01 |
 | R2 ($I_B$) | 4.32 | 0.01 |
 
