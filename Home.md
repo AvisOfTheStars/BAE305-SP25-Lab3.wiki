@@ -93,7 +93,7 @@ Use the equation Gain $A = \frac{I_C}{I_B}$ to solve for gain. This will show ho
 
 ## Section 1: LED Driving Circuits
 
-_Table 1. Real Values of the Resistors_
+_Table 1. Real Values of the Resistors as Measured with DMM_
 | Resistor Nominal Value (Ω) | Measured Value (Ω) |
 | :-----: | :-----: |
 | 270 | 269.4 |
