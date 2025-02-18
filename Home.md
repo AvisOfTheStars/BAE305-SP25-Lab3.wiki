@@ -73,9 +73,9 @@ _Figure : Controlling Motor Current and Speed using a Transistor. Retrieved from
 
 ### Step 1)
 
-Build the foll
+Build the circuit listed above. This circuit will use a motor and a diode in place of an LED. Then, we will take the following measurements with four different motor speeds as follows: slow, midpoint 1, midpoint 2, and fast. Our midpoints are just a speed between our minimum and maximum motor speeds.
 
-Similar to Part 1, 
+Similar to Part 1, we will take voltage readings at each of the points listed (T2, T3, T5, and T6) compared to ground. We will also record the R1, M1, and R2 components to measure voltage drop across our different components. Finally, we will record the current through the components and estimate the gain from our transistor.
 
 # Results: 
 
