@@ -10,6 +10,8 @@ In this lab we were introduced to transistors and motors. Through the investigat
 
 # Methods/Tests: 
 
+_Objective: Learn to use Diodes, LEDs, and transistors in a basic circuit._
+
 This lab will require the following equipment:
 * 1 Digital Multimeter
 * 1 DC Power Supply
@@ -90,7 +92,6 @@ Use the equation Gain $A = \frac{I_C}{I_B}$ to solve for gain. This will show ho
 # Results: 
 
 ## Section 1: LED Driving Circuits
-**Objective 1:**
 
 _Table 1. Real Values of the Resistors_
 | Resistor Nominal Value (Ω) | Measured Value (Ω) |
