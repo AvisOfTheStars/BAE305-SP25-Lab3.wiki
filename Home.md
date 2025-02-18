@@ -79,9 +79,13 @@ Build the circuit listed above. This circuit will use a motor and a diode in pla
 
 Similar to Part 1, we will take voltage readings at each of the points listed (T2, T3, T5, and T6) compared to ground. We will also record the R1, M1, and R2 components to measure voltage drop across our different components. Finally, we will record the current through the components and estimate the gain from our transistor.
 
-### Step 3) Vary speeds
+### Step 3) Adjust speeds
 
 We will repeat step 2 with four different motor speeds as follows: slow, midpoint 1, midpoint 2, and fast. Our midpoints are just a speed between our minimum and maximum motor speeds.
+
+### Step 4) Calculate gain and fill in tables
+
+Use the equation Gain $A = \frac{I_C}{I_B}$ to solve for gain. This will show how the motor current is controlled through varying the R2 current with the potentiometer.
 
 # Results: 
 
