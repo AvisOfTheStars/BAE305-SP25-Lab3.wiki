@@ -185,23 +185,25 @@ _Table 5. Controlling Motor Current and Speed Using a Transistor_
 ## Discussion Question 1:
 **How does the current through the LED compare between circuits 1 and 2?**
 
-The current through the LED was very similar between the first and second circuit (10.81 vs 10.65 mA, a 1.5% difference). This indicates that--from the perspective of the LED--the properties of the circuit are nearly identical. This aligns with what we observed about the second circuit: the transistor was fully saturated and thus behaved as a short circuit from the C to E terminals. In effect, except for the small (0.020V) voltage drop across the transistor, the two circuits are the same.
+The current through the LED was very similar between the first and second circuit (10.81 vs 10.65 mA, a 1.5% difference). This indicates that--from the perspective of the LED--the properties of the circuit are comparable in function. This aligns with what we observed about the second circuit: the transistor was fully saturated and thus behaved as a short circuit from the C to E terminals. In effect, except for the small (0.020V) voltage drop across the transistor, the two circuits are the same.
 
 ## Discussion Question 2:
 **The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?**
 
 Our $V_{CE}$ for the second circuit was much smaller than the value listed in the transistor's specification sheet (0.020V vs 1.2V, ~193% difference). Despite numerically differing from the specification sheet, we were able to verify that our transistor was in the saturation region despite the low saturation voltage (as noted in the discussion above). 
 
-The difference in magnitude likely comes from the difference in input current to the base. In the specification sheet the test condition for CE Saturation is listed as 375 mA, much larger that the 4.32 mA that we provided. On a percent basis, the difference ends up being approximately 195%, almost equivalent to the 193% difference in saturation voltage noted above. It is fair to assume that the slight difference in proportion lies in measuring or precision error and that the low comparative current is explanatory for the low comparative saturation voltage. 
+The difference in magnitude likely comes from the difference in input current to the base. In the specification sheet the test condition for CE Saturation is listed as 375 mA, much larger that the 4.32 mA that we provided. On a percent basis, the difference ends up being approximately 195%, almost equivalent to the 193% difference in saturation voltage noted above. It is fair to assume that the slight difference in proportion lies in measuring or precision error and that the low comparative current is explanatory for the low comparative saturation voltage.
 
 
 ## Discussion Question 3: 
 **What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?**
 
-As seen in Table 5, the voltage drop across the transistor when the motor was operating at its fastest was 0.131 Volts. This voltage is approximately 12 times greater than the voltage drop across the transistor for LED circuit at its brightest (0.011V, Table 4). However, the two circuits are not directly comparable. Though the circuit branches leading into the base of the transistor are equivalent, the resistor R1 preceding the motor/LED differed (2.2Ω vs 270 Ω). 
+As seen in Table 5, the voltage drop across the transistor when the motor was operating at its fastest was 0.131 Volts. This voltage is approximately 12 times greater than the voltage drop across the transistor for LED circuit at its brightest (0.011V, Table 4). However, the two circuits are not directly comparable. Though the circuit branches leading into the base of the transistor are equivalent, the resistor R1 preceding the motor/LED differed (2.2Ω vs 270 Ω). This could be due to a difference in power draw or current. Since the transistor was controlling a larger amount of current for the motor than the LED, it makes sense that the voltage drop would also be greater across the transistor due to internal inefficiencies. Any internal inefficiencies in resistance will lead to a greater voltage drop at higher currents.
 
 ## Discussion Question 4: 
 **How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
+
+From table 5, our motor current ($I_C$) was measured to be 113.6mA and our base current ($I_B$) was measured at 1.82mA at the fast setting. From table 4, our LED current ($I_C$) was measured to be 10.60mA while our base current ($I_B$) was 4.33mA.
 
 
 
