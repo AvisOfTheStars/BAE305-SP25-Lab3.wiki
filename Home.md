@@ -28,7 +28,11 @@ Notes (temporary):
 * Voltage from B to E of transistor is spec to 0.7V
     * 4.3 mA 
 
+### Step 1)
+
 Begin the lab by measuring the actual resistance of all resistors that will be used. Record each value and verify that every resistor is within tolerance.
+
+### Step 2)
 
 Assemble the circuit shown below in Figure 1 on the breadboard. 
 
@@ -42,15 +46,18 @@ Use Ohm's Law (V = IR) to calculate the current through the resistor. The calcul
 
 For our purposes, the voltage drop measured across the LED in this step is the maximum voltage drop across the LED, also known as the forward voltage. 
 
-
-After all relevant values have been recorded, add a transistor by modifying the circuit as shown below in Figure 2.
+### Step 3)
+Modify the circuit by adding a transistor as shown below in Figure 2.
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%202%20LED%20Transistor%20Switch.png)
 
 _Figure 2: Circuit diagram featuring a LED driven by a fixed current transistor. Retrieved from Lab 3 Manual._
 
-Similar to the previous circuit, measure and record the voltages at each test point, the voltage drop across each element, and the current in each branch of the circuit. Verify the measured values by comparing the measured current to the current that would be expected from Ohm's Law. 
+Similar to the previous step, measure and record the voltages at each test point, the voltage drop across each element, and the current in each branch of the circuit. Verify the measured values by comparing the measured current to the current that would be expected from Ohm's Law. 
 
+Note that the transistor should be saturated for this step of the lab. After recording all necessary values, experiment with the DCPS voltage to see what happens when the input current to the transistor is below saturation. The forward voltage of the transistor (base to emitter) should begin to linearly decrease while the current through the collector should immediately fall close to zero. 
+
+### Step 4)
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%203%20LED%20Transistor%20Potentiometer.png)
 
@@ -149,11 +156,19 @@ _Table 5. Controlling Motor Current and Speed Using a Transistor_
 | Gain ($I_C / I_B$) | 350 | 310.1 | 315.2 | 62.42 |
 
 # Discussion: 
-**Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?**
+**Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?**
+
+
+
+**Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?**
+
+
+
+**Discussion Question 3: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?**
 
 As seen in Table 5, the voltage drop across the transistor when the motor was operating at its fastest was 0.131 Volts. This voltage is approximately 12 times greater than the voltage drop across the transistor for LED circuit at its brightest (0.011V, Table 4). However, the two circuits are not directly comparable. Though the circuit branches leading into the base of the transistor are equivalent, the resistor R1 preceding the motor/LED differed (2.2&Omega; vs 270 &Omega;). 
 
-**Discussion Question 2: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
+**Discussion Question 4: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
 
 
 
