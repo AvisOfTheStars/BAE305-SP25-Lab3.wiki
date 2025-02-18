@@ -21,7 +21,7 @@ This lab will require the following equipment:
 * 1 NTE 125 diode
 * 1 TIP31C transistor
 
-### Part 1: LED Driving Circuits
+## Part 1: LED Driving Circuits
 Notes (temporary):
 * Voltage is constant for individual LEDs
 * Voltage into Collector end of transistor should be small to remain in saturation region
@@ -65,11 +65,17 @@ _Figure : Circuit diagram of an LED driven by a varied current transistor. Retri
 
 In the circuit diagram above, R3 is a controlled resistance potentiometer. Altering the resistance of R3 changes the characteristics of the circuit.
 
-### Part 2: Motor Driving Circuit
+## Part 2: Motor Driving Circuit
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%204%20Motor%20Transistor%20Potentiometer.png)
 
 _Figure : Controlling Motor Current and Speed using a Transistor. Retrieved from Lab 3 Manual._
+
+### Step 1)
+
+Build the foll
+
+Similar to Part 1, 
 
 # Results: 
 
