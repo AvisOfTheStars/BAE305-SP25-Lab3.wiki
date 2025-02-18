@@ -73,13 +73,15 @@ _Figure : Controlling Motor Current and Speed using a Transistor. Retrieved from
 
 ### Step 1) Build motor circuit
 
-Build the circuit listed above. This circuit will use a motor and a diode in place of an LED. 
+Build the circuit listed above. This circuit will use a motor and a diode in place of an LED. Start with the motor at the slowest speed possible by tuning the potentiometer.
 
-### Step 2) Measure voltages and currents with variable speeds
-
-Next, we will take the following measurements with four different motor speeds as follows: slow, midpoint 1, midpoint 2, and fast. Our midpoints are just a speed between our minimum and maximum motor speeds.
+### Step 2) Measure voltages and currents
 
 Similar to Part 1, we will take voltage readings at each of the points listed (T2, T3, T5, and T6) compared to ground. We will also record the R1, M1, and R2 components to measure voltage drop across our different components. Finally, we will record the current through the components and estimate the gain from our transistor.
+
+### Step 3) Vary speeds
+
+We will repeat step 2 with four different motor speeds as follows: slow, midpoint 1, midpoint 2, and fast. Our midpoints are just a speed between our minimum and maximum motor speeds.
 
 # Results: 
 
