@@ -6,7 +6,7 @@
   02/17/2025
 
 # Lab Summary
-In this lab we were introduced to transistors and motors. Through the investigation of four similar circuits we determined that the gain of our transistor was not a fixed property. Additionally, a voltage drop was observed across the transistor (from collector to emitter), further supporting that it was not an ideal element. 
+In this lab we were introduced to transistors and motors. Through the investigation of four similar circuits we determined that the gain of our transistor was not a fixed property. The transistor became fully saturated when the input to the base was 0.375mA, at which point the CE current plateaued. Additionally, a voltage drop was observed across the transistor (from collector to emitter), further supporting that it was not an ideal element. 
 
 # Methods/Tests: 
 
@@ -38,14 +38,18 @@ _Figure 1: Circuit diagram featuring an LED in series with a switch. Retrieved f
 
 For both states of the switch, use the digital multimeter measure and record the voltage drop across each component and the current through the circuit. Since all elements are connected in series the current should be the same at all points.
 
-Use Ohm's Law (V = IR) to calculate the current through the resistor. The calculated value should align with the measured value.
+Use Ohm's Law (V = IR) to calculate the current through the resistor. The calculated value should align with the measured value. The resistor must be used instead of the LED because the LED has a non-linear I-V curve that results in non-constant resistance.
 
-The voltage drop measured across the LED in this step is the maximum voltage drop across the LED. 
+For our purposes, the voltage drop measured across the LED in this step is the maximum voltage drop across the LED, also known as the forward voltage. 
+
+
+After all relevant values have been recorded, add a transistor by modifying the circuit as shown below in Figure 2.
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%202%20LED%20Transistor%20Switch.png)
 
-_Figure : Circuit diagram featuring a LED driven by a fixed current transistor. Retrieved from Lab 3 Manual._
+_Figure 2: Circuit diagram featuring a LED driven by a fixed current transistor. Retrieved from Lab 3 Manual._
 
+Similar to the previous circuit, measure and record the voltages at each test point, the voltage drop across each element, and the current in each branch of the circuit. Verify the measured values by comparing the measured current to the current that would be expected from Ohm's Law. 
 
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%203%20LED%20Transistor%20Potentiometer.png)
