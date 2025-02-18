@@ -28,11 +28,11 @@ Notes (temporary):
 * Voltage from B to E of transistor is spec to 0.7V
     * 4.3 mA 
 
-### Step 1)
+### Step 1) Measure resistors
 
 Begin the lab by measuring the actual resistance of all resistors that will be used. Record each value and verify that every resistor is within tolerance.
 
-### Step 2)
+### Step 2) Build LED circuit
 
 Assemble the circuit shown below in Figure 1 on the breadboard. 
 
@@ -46,7 +46,7 @@ Use Ohm's Law (V = IR) to calculate the current through the resistor. The calcul
 
 For our purposes, the voltage drop measured across the LED in this step is the maximum voltage drop across the LED, also known as the forward voltage. 
 
-### Step 3)
+### Step 3) Add transistor to LED circuit
 Modify the circuit by adding a transistor as shown below in Figure 2.
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%202%20LED%20Transistor%20Switch.png)
@@ -57,7 +57,7 @@ Similar to the previous step, measure and record the voltages at each test point
 
 Note that the transistor should be saturated for this step of the lab. After recording all necessary values, experiment with the DCPS voltage to see what happens when the input current to the transistor is below saturation. The forward voltage of the transistor (base to emitter) should begin to linearly decrease while the current through the collector should immediately fall close to zero. 
 
-### Step 4)
+### Step 4) Add potentiometer to LED and transistor Circuit
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Lab3/blob/main/Lab%203%20Circuit%20Diagram%203%20LED%20Transistor%20Potentiometer.png)
 
@@ -71,9 +71,13 @@ In the circuit diagram above, R3 is a controlled resistance potentiometer. Alter
 
 _Figure : Controlling Motor Current and Speed using a Transistor. Retrieved from Lab 3 Manual._
 
-### Step 1)
+### Step 1) Build motor circuit
 
-Build the circuit listed above. This circuit will use a motor and a diode in place of an LED. Then, we will take the following measurements with four different motor speeds as follows: slow, midpoint 1, midpoint 2, and fast. Our midpoints are just a speed between our minimum and maximum motor speeds.
+Build the circuit listed above. This circuit will use a motor and a diode in place of an LED. 
+
+### Step 2) Measure voltages and currents with variable speeds
+
+Next, we will take the following measurements with four different motor speeds as follows: slow, midpoint 1, midpoint 2, and fast. Our midpoints are just a speed between our minimum and maximum motor speeds.
 
 Similar to Part 1, we will take voltage readings at each of the points listed (T2, T3, T5, and T6) compared to ground. We will also record the R1, M1, and R2 components to measure voltage drop across our different components. Finally, we will record the current through the components and estimate the gain from our transistor.
 
