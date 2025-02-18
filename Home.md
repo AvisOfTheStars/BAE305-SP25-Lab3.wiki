@@ -157,7 +157,7 @@ _Table 4. Controlling LED Current Using a Transistor_
 | R2 ($I_B$) | 0.0051 | 0.0081 | 0.0254 | 4.286 |
 | Gain ($I_C / I_B$) | 219.00 | 243.33 | 268.03 | 2.47 |
 
-Example calculation for components: $I_{C}$ = $\frac{V_{R_1}}{R1}$ = $\frac{0.301}}{269.4}$ 1.117mA
+Example calculation for components: $I_{C}$ = $\frac{V_{R_1}}{R1}$ = $\frac{0.301}{269.4}$ 1.117mA
 
 $I_{R_1, Off}$ = 0
 
