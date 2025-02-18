@@ -83,7 +83,6 @@ _Table 1. Real Values of the Resistors_
 | 1000 | 985 |
 | 2.2 | 2.3 |
 
-
 _Table 2. Measurements in a Circuit With an LED Directly Connected to a Switch_
 | Test Point | Voltage (Switch On, V) | Voltage (Switch Off, V) |
 | ---- | :----: | :----: |
@@ -97,6 +96,11 @@ _Table 2. Measurements in a Circuit With an LED Directly Connected to a Switch_
 |  | Current Through (Switch On, mA) | Current Through (Switch Off, mA) |
 | LED 1 | 10.81 | 0.01 |
 
+Calculated current:
+
+$I_{R_1, On}$ = $\frac{V_{R_1}}{R_1}$ = $\frac{2.902V}{269.4&Omega;}$ = 10.77 mA (0.04 mA difference from measured)
+
+$I_{R_1, Off}$ = 0
 
 
 _Table 3. Measurements on a Circuit With an LED Connected Through a Transistor_
@@ -115,6 +119,11 @@ _Table 3. Measurements on a Circuit With an LED Connected Through a Transistor_
 | LED 1 ($I_C$) | 10.65 | 0.01 |
 | R2 ($I_B$) | 4.32 | 0.01 |
 
+Calculated current: 
+
+$I_{R_1, On}$ = $\frac{2.890V}{269.4&Omega;}$ = 10.73 mA (0.08 mA difference from measured)
+
+$I_{R_1, Off}$ = 0
 
 
 _Table 4. Controlling LED Current Using a Transistor_
@@ -158,7 +167,7 @@ _Table 5. Controlling Motor Current and Speed Using a Transistor_
 # Discussion: 
 **Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?**
 
-
+The current through the LED was very similar between the first and second circuit (10.81 vs 10.65 mA, a 1.5% difference). This indicates that--from the perspective of the LED--the properties of the circuit are nearly identical. This aligns with what we observed about the second circuit: the transistor was fully saturated and thus behaved as a short circuit from the C to E terminals. In effect, except for the small (0.020V) voltage drop across the transistor, the two circuits are the same.
 
 **Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?**
 
