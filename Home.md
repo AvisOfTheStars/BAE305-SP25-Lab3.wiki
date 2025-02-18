@@ -1,3 +1,4 @@
+
 # Lab Report 3: Transistors as Switches
 
 * Benjamin Lin
@@ -204,9 +205,9 @@ As seen in Table 5, the voltage drop across the transistor when the motor was op
 ## Discussion Question 4: 
 **How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
 
-From table 5, our motor current ($I_C$) was measured to be 113.6mA and our base current ($I_B$) was measured at 1.82mA at the fast setting. From table 4, our LED current ($I_C$) was measured to be 10.60mA while our base current ($I_B$) was 4.33mA. Comparing the two circuits, the motor draws 1,071% more current (10.7x) that of the LED. Assuming that the switch was barely meeting the current requirements for the LED, it can be assumed that the 
-
-
+From table 5, our motor current ($I_C$) was measured to be 113.6mA and our base current ($I_B$) was measured at 1.82mA at the fast setting. From table 4, our LED current ($I_C$) was measured to be 10.60mA while our base current ($I_B$) was 4.33mA. Comparing the two circuits, the motor draws 1,071% more current (10.7x) that of the LED. Assuming that the switch was barely meeting the current requirements for the LED, it can be assumed that the switch will be unable to support the motor directly. Instead, a transistor switch would be required to handle the over 10x higher current draw of the motor.
 
 # Conclusion: 
+
+
 
