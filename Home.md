@@ -209,5 +209,9 @@ From table 5, our motor current ($I_C$) was measured to be 113.6mA and our base 
 
 # Conclusion: 
 
+In this lab, we looked at using transistors as switches and compared them to normal switches through behavior in LED and motor circuits. Through the different parts of the lab, we found that the gain and voltage drop through the transistor varies depending on the circuit it is implemented into and the current flow through our circuits. To identify behavior of the transistor, we looked at our voltage drop across the transistor $V_{CE}$ which seemed to vary based on the current running through the circuit. In the LED circuit, there was a small amount of current draw in comparison to the motor circuit. This was reflected with a small voltage drop of 0.011V across the transistor. When it was used in the motor circuit, it had a significantly higher voltage drop of 0.131V. This demonstrated that, while transistors can be used for higher current systems, they still include other inefficiencies.
 
+In addition to understanding the transistor, we recognized the limits with our other components. We assumed that for high current systems like motors, a transistor is necessary to control the circuit because it can handle the higher currents, while a mechanical switch is less applicable. When analyzing our LED and motor circuits, we saw a 10x larger current draw through the motor circuit which the mechanical switch would likely not be able to handle. Instead, we used our transistor which applied a large gain and allowed the motor to run at different fast and slow speeds.
+
+Overall, the lab was useful in understanding the importance of implementing transistors into high current circuits and also understanding where they are comparable to other components like mechanical switches.
 
