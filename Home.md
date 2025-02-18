@@ -182,7 +182,7 @@ _Table 5. Controlling Motor Current and Speed Using a Transistor_
 | Calculated | Current (Slow Motor, mA) | Current (Midpoint 1, mA) | Current (Midpoint 2, mA) | Current (Fast Motor, mA) |
 | M1 ($I_C$) | 75.65 | 109.13 | 109.13 | 113.478 |
 | R2 ($I_B$) | 0.4041 | 0.3807 | 0.3929 | 1.7838 |
-| Gain ($I_C / I_B$) | 350 | 310.1 | 315.2 | 62.42 |
+| Gain ($I_C / I_B$) | 187.206 | 286.66 | 277.76| 63.619 |
 
 # Discussion: 
 ## Discussion Question 1:
