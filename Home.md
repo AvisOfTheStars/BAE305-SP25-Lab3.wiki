@@ -122,7 +122,7 @@ $I_{R_1, Off}$ = 0
 
 _Table 3. Measurements on a Circuit With an LED Connected Through a Transistor_
 | Test Point | Voltage (Switch On, V) | Voltage (Switch Off, V) |
-| ---- | :----: | :----: |
+| :----: | :----: | :----: |
 | T2 | 2.073 | 5.003 |
 | T3 ($V_{CE}$) | 0.020 | 3.473 |
 | T5 ($V_{BE}$) | 0.710 | 0.000 |
@@ -132,7 +132,7 @@ _Table 3. Measurements on a Circuit With an LED Connected Through a Transistor_
 | LED1 | 2.056 | 0.191 |
 | R2 | 4.225 | 0.000 |
 | S1 | 0.000 | 4.539 |
-|  | Current Through (Switch On, mA) | Current Through (Switch Off, mA) |
+| :----: | Current Through (Switch On, mA) | Current Through (Switch Off, mA) |
 | LED 1 ($I_C$) | 10.65 | 0.01 |
 | R2 ($I_B$) | 4.32 | 0.01 |
 
@@ -145,7 +145,7 @@ $I_{R_1, Off}$ = 0
 
 _Table 4. Controlling LED Current Using a Transistor_
 | Test Point | Voltage (Dim LED, V) | Voltage (Midpoint 1, V) | Voltage (Midpoint 2, V) | Voltage (Bright LED, V) |
-| ---- | :----: | :----: | :----: | :----: |
+| :----: | :----: | :----: | :----: | :----: |
 | T2 | 4.697 | 4.482 | 3.247 | 2.067 |
 | T3 ($V_{CE}$) | 2.831 | 2.572 | 1.271 | 0.011 |
 | T5 ($V_{BE}$) | 0.565 | 0.570 | 0.602 | 0.699 |
@@ -159,7 +159,7 @@ _Table 4. Controlling LED Current Using a Transistor_
 | R2 ($I_B$) | 0.0028 | 0.0087 | 0.0235 | 4.33 |
 | Gain ($I_C / I_B$) | 350 | 209.2 | 284.3 | 2.448 |
 
-R2 measured in microamps (reported in miliamps regardless) for all except brightest b/c too small
+These values were all measured with the DMM during Part 1, Step 2. _Note: R2 measured in microamps (reported in milliamps regardless) for all except when LED was at brightest because the value was too small._
 
 
 ## Section 2: Motor Driving Circuit
