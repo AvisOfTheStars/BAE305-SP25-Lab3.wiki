@@ -171,6 +171,9 @@ The current through the LED was very similar between the first and second circui
 
 **Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?**
 
+Our $V_{CE}$ for the second circuit was much smaller than the value listed in the transistor's specification sheet (0.020V vs 1.2V, ~193% difference). Despite numerically differing from the specification sheet, we were able to verify that our transistor was in the saturation region despite the low saturation voltage (as noted in the discussion above). 
+
+The difference in magnitude likely comes from the difference in input current to the base. In the specification sheet the test condition for CE Saturation is listed as 375 mA, much larger that the 4.32 mA that we provided. On a percent basis, the difference ends up being approximately 195%, almost equivalent to the 193% difference in saturation voltage noted above. It is fair to assume that the slight difference in proportion lies in measuring or precision error and that the low comparative current is explanatory for the low comparative saturation voltage. 
 
 
 **Discussion Question 3: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?**
