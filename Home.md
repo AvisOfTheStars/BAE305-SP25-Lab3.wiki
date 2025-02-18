@@ -136,13 +136,6 @@ _Table 3. Measurements on a Circuit With an LED Connected Through a Transistor_
 | LED 1 ($I_C$) | 10.65 | 0.01 |
 | R2 ($I_B$) | 4.32 | 0.01 |
 
-Calculated current: 
-
-$I_{R_1, On}$ = $\frac{2.890V}{269.4Ω}$ = 10.73 mA (0.08 mA difference from measured)
-
-$I_{R_1, Off}$ = 0
-
-
 _Table 4. Controlling LED Current Using a Transistor_
 | Test Point | Voltage (Dim LED, V) | Voltage (Midpoint 1, V) | Voltage (Midpoint 2, V) | Voltage (Bright LED, V) |
 | :----: | :----: | :----: | :----: | :----: |
@@ -154,10 +147,18 @@ _Table 4. Controlling LED Current Using a Transistor_
 | R1 | 0.301 | 0.531 | 1.834 | 2.848 |
 | LED1 | 1.859 | 1.898 | 1.990 | 2.054 |
 | R2 | 0.005 | 0.008 | 0.025 | 4.222 |
-|  | Current (Dim LED, mA) | Current (Midpoint 1, mA) | Current (Midpoint 2, mA) | Current (Bright LED, mA) |
+| Measured | Current (Dim LED, mA) | Current (Midpoint 1, mA) | Current (Midpoint 2, mA) | Current (Bright LED, mA) |
 | LED 1 ($I_C$) | 0.98 | 1.82 | 6.68 | 10.60 |
 | R2 ($I_B$) | 0.0028 | 0.0087 | 0.0235 | 4.33 |
 | Gain ($I_C / I_B$) | 350 | 209.2 | 284.3 | 2.448 |
+| Calculated | Current (Dim LED, mA) | Current (Midpoint 1, mA) | Current (Midpoint 2, mA) | Current (Bright LED, mA) |
+| LED 1 ($I_C$) | 1.117 | 1.971 | 6.808 | 10.572 |
+| R2 ($I_B$) | 0.0051 | 0.0081 | 0.0254 | 4.286 |
+| Gain ($I_C / I_B$) | 219.00 | 243.33 | 268.03 | 2.47 |
+
+Example calculation for components: $I_{C}$ = $\frac{V_{R_1}}{R1}$ = $\frac{0.301}}{269.4}$ 1.117mA
+
+$I_{R_1, Off}$ = 0
 
 These values were all measured with the DMM during Part 1, Step 2. _Note: R2 measured in microamps (reported in milliamps regardless) for all except when LED was at brightest because the value was too small._
 
@@ -203,7 +204,7 @@ As seen in Table 5, the voltage drop across the transistor when the motor was op
 ## Discussion Question 4: 
 **How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
 
-From table 5, our motor current ($I_C$) was measured to be 113.6mA and our base current ($I_B$) was measured at 1.82mA at the fast setting. From table 4, our LED current ($I_C$) was measured to be 10.60mA while our base current ($I_B$) was 4.33mA.
+From table 5, our motor current ($I_C$) was measured to be 113.6mA and our base current ($I_B$) was measured at 1.82mA at the fast setting. From table 4, our LED current ($I_C$) was measured to be 10.60mA while our base current ($I_B$) was 4.33mA. Comparing the two circuits, the motor draws 1,071% more current (10.7x) that of the LED. Assuming that the switch was barely meeting the current requirements for the LED, it can be assumed that the 
 
 
 
