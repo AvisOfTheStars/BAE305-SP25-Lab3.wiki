@@ -25,7 +25,7 @@ This lab will require the following equipment:
 * 1 TIP31C transistor
 
 ## Part 1: LED Driving Circuits
-Notes (temporary):
+Notes:
 * Voltage is constant for individual LEDs
 * Voltage into Collector end of transistor should be small to remain in saturation region
 * Voltage from B to E of transistor is spec to 0.7V
